@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Islands
+Comment=Place a tortoise on every island
+Exec=islands
+Icon=net.dunevent.Islands
+Terminal=false
+Type=Application
+Categories=Game;LogicGame;GTK;
+Keywords=puzzle;logic;queens;star battle;tortoise;
+StartupNotify=true
+DBusActivatable=false
+X-Purism-FormFactor=Workstation;Mobile;

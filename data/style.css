@@ -1,0 +1,28 @@
+.board {
+  background: none;
+}
+
+.bar-button {
+  min-width: 52px;
+  min-height: 44px;
+  -gtk-icon-size: 20px;
+}
+
+.count-badge {
+  font-size: smaller;
+  font-weight: bold;
+  font-feature-settings: "tnum";
+  min-width: 14px;
+  padding: 1px 5px;
+  margin: 0 2px 1px 0;
+  border-radius: 999px;
+  background-color: alpha(currentColor, 0.15);
+}
+
+.count-badge.dimmed {
+  opacity: 0.5;
+}
+
+.stage-heading {
+  min-height: 36px;
+}

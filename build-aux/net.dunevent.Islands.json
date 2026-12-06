@@ -1,0 +1,54 @@
+{
+    "app-id": "net.dunevent.Islands",
+    "runtime": "org.gnome.Platform",
+    "runtime-version": "51",
+    "sdk": "org.gnome.Sdk",
+    "sdk-extensions": [
+        "org.freedesktop.Sdk.Extension.rust-stable"
+    ],
+    "command": "islands",
+    "finish-args": [
+        "--share=ipc",
+        "--socket=wayland",
+        "--socket=fallback-x11",
+        "--device=dri"
+    ],
+    "build-options": {
+        "append-path": "/usr/lib/sdk/rust-stable/bin"
+    },
+    "modules": [
+        {
+            "name": "islands",
+            "buildsystem": "simple",
+            "build-options": {
+                "build-args": [
+                    "--share=network"
+                ],
+                "env": {
+                    "CARGO_HOME": "/run/build/islands/cargo"
+                }
+            },
+            "build-commands": [
+                "cargo build --release --locked",
+                "install -Dm755 target/release/islands /app/bin/islands",
+                "install -Dm644 data/net.dunevent.Islands.desktop /app/share/applications/net.dunevent.Islands.desktop",
+                "install -Dm644 data/net.dunevent.Islands.metainfo.xml /app/share/metainfo/net.dunevent.Islands.metainfo.xml",
+                "install -Dm644 data/icons/hicolor/scalable/apps/net.dunevent.Islands.svg /app/share/icons/hicolor/scalable/apps/net.dunevent.Islands.svg",
+                "install -Dm644 data/icons/hicolor/symbolic/apps/net.dunevent.Islands-symbolic.svg /app/share/icons/hicolor/symbolic/apps/net.dunevent.Islands-symbolic.svg"
+            ],
+            "sources": [
+                {
+                    "type": "dir",
+                    "path": "..",
+                    "skip": [
+                        "target",
+                        ".flatpak",
+                        ".flatpak-builder",
+                        ".git",
+                        "dist"
+                    ]
+                }
+            ]
+        }
+    ]
+}

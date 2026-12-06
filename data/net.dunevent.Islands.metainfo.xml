@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.dunevent.Islands</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Islands</name>
+  <summary>Place a tortoise on every island</summary>
+  <developer id="net.dunevent">
+    <name>Islands Contributors</name>
+  </developer>
+  <description>
+    <p>
+      A logic puzzle on a grid of islands. Place one tortoise on every island so that
+      each row and each column holds exactly one, and no two tortoises sit on
+      neighboring blocks, not even diagonally.
+    </p>
+    <ul>
+      <li>Endless puzzles from 6×6 to 9×9, each with exactly one solution</li>
+      <li>Every step can be deduced, so no guessing is ever needed</li>
+      <li>Twigs to mark blocks where a tortoise can’t go, placed by hand or automatically</li>
+      <li>Hints that explain the next step</li>
+      <li>Undo, redo, and restart</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">net.dunevent.Islands.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/game.png</image>
+      <caption>A puzzle in progress</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/hint.png</image>
+      <caption>A hint explaining the next step</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/check.png</image>
+      <caption>A broken rule drying out the grass</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/help.png</image>
+      <caption>How to Play</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/solved.png</image>
+      <caption>A solved puzzle</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/wide.png</image>
+      <caption>A puzzle in a wide window</caption>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://dev.dunevent.net/aj/Islands</url>
+  <url type="bugtracker">https://dev.dunevent.net/aj/Islands/issues</url>
+  <url type="vcs-browser">https://dev.dunevent.net/aj/Islands</url>
+  <url type="donation">https://dunevent.net/donate</url>
+  <content_rating type="oars-1.1"/>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <releases>
+    <release version="0.1.0" date="2026-12-05"/>
+  </releases>
+</component>
