@@ -6,8 +6,9 @@
   <name>Islands</name>
   <summary>Place a tortoise on every island</summary>
   <developer id="net.dunevent">
-    <name>Islands Contributors</name>
+    <name>Islands contributors</name>
   </developer>
+  <update_contact>aj@dunevent.net</update_contact>
   <description>
     <p>
       A logic puzzle on a grid of islands. Place one tortoise on every island so that
@@ -25,28 +26,28 @@
   <launchable type="desktop-id">net.dunevent.Islands.desktop</launchable>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/game.png</image>
       <caption>A puzzle in progress</caption>
+      <image>https://dev.dunevent.net/aj/Islands/raw/branch/main/docs/screenshots/game.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/hint.png</image>
       <caption>A hint explaining the next step</caption>
+      <image>https://dev.dunevent.net/aj/Islands/raw/branch/main/docs/screenshots/hint.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/check.png</image>
       <caption>A broken rule drying out the grass</caption>
+      <image>https://dev.dunevent.net/aj/Islands/raw/branch/main/docs/screenshots/check.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/help.png</image>
       <caption>How to Play</caption>
+      <image>https://dev.dunevent.net/aj/Islands/raw/branch/main/docs/screenshots/help.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/solved.png</image>
       <caption>A solved puzzle</caption>
+      <image>https://dev.dunevent.net/aj/Islands/raw/branch/main/docs/screenshots/solved.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Islands/main/docs/screenshots/wide.png</image>
       <caption>A puzzle in a wide window</caption>
+      <image>https://dev.dunevent.net/aj/Islands/raw/branch/main/docs/screenshots/wide.png</image>
     </screenshot>
   </screenshots>
   <url type="homepage">https://dev.dunevent.net/aj/Islands</url>
@@ -54,6 +55,10 @@
   <url type="vcs-browser">https://dev.dunevent.net/aj/Islands</url>
   <url type="donation">https://dunevent.net/donate</url>
   <content_rating type="oars-1.1"/>
+  <branding>
+    <color type="primary" scheme_preference="light">#c4e8f7</color>
+    <color type="primary" scheme_preference="dark">#12506e</color>
+  </branding>
   <requires>
     <display_length compare="ge">360</display_length>
   </requires>
@@ -63,6 +68,16 @@
     <control>touch</control>
   </supports>
   <releases>
+    <release version="0.1.1" date="2026-12-24">
+      <description>
+        <p>Metainfo updates.</p>
+        <ul>
+          <li>An update contact</li>
+          <li>Brand colours</li>
+          <li>Screenshots hosted on Forgejo</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-12-05"/>
   </releases>
 </component>
