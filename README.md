@@ -69,21 +69,13 @@ cargo test
 
 `cargo test` checks the puzzle generator: every generated puzzle has one solution, deduction alone reaches it, and the hints can finish it.
 
+## Feedback and support
+
+Bugs and ideas are welcome in the [issue tracker](https://dev.dunevent.net/aj/Islands/issues). If you would like to support the work, [donations](https://dunevent.net/donate) are appreciated.
+
 ## AI Disclaimer
 
 This project has relied extensively on AI-assisted development, primarily Anthropic's Claude (various models), under human direction and manual testing.
-
-### Contribution Profile
-
-```
-Phase                    Human █                  ░ AI
-───────────────────────────────────────────────────────
-Requirements & Scope      100% ████████████████████  0%
-Architecture & Design      65% █████████████░░░░░░░ 35%
-Implementation             15% ███░░░░░░░░░░░░░░░░░ 85%
-Testing                    85% █████████████████░░░ 15%
-Documentation              25% █████░░░░░░░░░░░░░░░ 75%
-```
 
 ## License
 
